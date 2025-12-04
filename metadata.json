@@ -1,0 +1,5 @@
+{
+  "name": "Desktop Partition Simulator",
+  "description": "A realistic computer monitor simulator to test and visualize desktop partition wallpapers. Upload your own design or generate one with AI.",
+  "requestFramePermissions": []
+}
